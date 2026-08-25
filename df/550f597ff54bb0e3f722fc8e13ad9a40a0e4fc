@@ -1,0 +1,14 @@
+src/content/blog/fastestdetv2-a-light-weight-object-detector.mdx
+  h_447beade967432 11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.2",
+  "base_commit_sha": "df550f597ff54bb0e3f722fc8e13ad9a40a0e4fc",
+  "prompts": {},
+  "humans": {
+    "h_447beade967432": {
+      "author": "Pairman Guo <pairmanxlr@gmail.com>"
+    }
+  }
+}
