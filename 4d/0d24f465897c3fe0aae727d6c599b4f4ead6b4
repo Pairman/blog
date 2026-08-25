@@ -1,0 +1,43 @@
+src/content/blog/fastestdetv2-a-light-weight-object-detector.mdx
+  s_cec893d9960ebd::t_77d0cbfb7534f7 13
+  s_cec893d9960ebd::t_6542bceabd6593 42-43,49-50,52-53,56
+  s_cec893d9960ebd::t_e8b1533521766d 19
+  h_447beade967432 11
+  s_cec893d9960ebd::t_bf863dc7bd6a70 68
+  s_cec893d9960ebd::t_bf42094a70e591 111
+  s_cec893d9960ebd::t_3a152267baa9c3 18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.2",
+  "base_commit_sha": "4d0d24f465897c3fe0aae727d6c599b4f4ead6b4",
+  "prompts": {},
+  "humans": {
+    "h_447beade967432": {
+      "author": "Pairman Guo <pairmanxlr@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_cec893d9960ebd": {
+      "agent_id": {
+        "tool": "trae",
+        "id": "6a8d3fb4c1c4863835c9a5e3",
+        "model": "DeepSeek-V4-Flash-Official"
+      },
+      "human_author": "Pairman Guo <pairmanxlr@gmail.com>",
+      "custom_attributes": {
+        "dedupe_key": "6a8d3fb4c1c4863835c9a5e3:6a8d407ec1c4863835c9a63c:afterEdit:37589653",
+        "client_type": "ide",
+        "tool_type": "builtin",
+        "tool_use_id": "6a8d407ec1c4863835c9a63c",
+        "edit_kind": "file_edit",
+        "tool_id": "icube:applyChatSnapshotPatch",
+        "operation_id": "6a8d407ec1c4863835c9a63c",
+        "runtime_client": "trae-tob-git-ai",
+        "session_id": "6a8d3fb4c1c4863835c9a5e3",
+        "source_scene": "agent",
+        "external_session_id": "6a8d3fb4c1c4863835c9a5e3"
+      }
+    }
+  }
+}
