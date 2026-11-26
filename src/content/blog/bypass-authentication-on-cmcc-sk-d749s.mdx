@@ -37,6 +37,15 @@ curl -X POST -H "Mac: <DEVICE_MAC>" --data '{}' http://192.168.1.1:8080/cgi-bin/
 
 The gate opens and the admin API is reachable. Classic CWE-290 — authenticating on client-supplied input.
 
+## 3. The real admin password
+
+With telnet access, youcan dump admin password from the `DevAuthInfo` field. Mine is:
+
+```text
+CMCCAdmin
+nE7jA%5m
+```
+
 ## Takeaway
 
 Now I can own my router.
